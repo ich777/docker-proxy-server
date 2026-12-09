@@ -1,5 +1,7 @@
 FROM golang:1.26-alpine AS builder
 
+ENV GOTOOLCHAIN=auto
+
 WORKDIR /tmp
 
 RUN apk update &&\
